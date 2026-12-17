@@ -14,6 +14,33 @@ export const apexAmerica: CaseStudy = {
       },
     },
     {
+      src: "/projects/apex-america/gptw-mailings.webp",
+      width: 1600,
+      height: 871,
+      alt: {
+        es: "Mailings de la Encuesta de clima GPTW, ediciones 2017 y 2018",
+        en: "Great Place to Work climate survey mailings, 2017 and 2018 editions",
+      },
+    },
+    {
+      src: "/projects/apex-america/aco18-banners.webp",
+      width: 1600,
+      height: 1826,
+      alt: {
+        es: "Cabeceras y pies de mailing de Acordonarse 2018 en tres variantes de color",
+        en: "Acordonarse 2018 mailing headers and footers in three color variants",
+      },
+    },
+    {
+      src: "/projects/apex-america/aco18-credencial.webp",
+      width: 1600,
+      height: 1131,
+      alt: {
+        es: "Credenciales de prensa de Acordonarse 2018",
+        en: "Press passes for Acordonarse 2018",
+      },
+    },
+    {
       src: "/projects/apex-america/apex-chapa.webp",
       width: 1200,
       height: 1055,
