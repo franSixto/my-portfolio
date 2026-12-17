@@ -18,6 +18,24 @@ export const ortopediaParaTi: CaseStudy = {
       },
     },
     {
+      src: "/projects/ortopedia-para-ti/figma-producto.webp",
+      width: 1440,
+      height: 1500,
+      alt: {
+        es: "Diseño final en Figma de la ficha de producto de la Bota Walker",
+        en: "Final Figma design of the Walker boot product page",
+      },
+    },
+    {
+      src: "/projects/ortopedia-para-ti/figma-mobile.webp",
+      width: 1600,
+      height: 1094,
+      alt: {
+        es: "Tres pantallas de la home de Ortopedia Para Ti en móvil",
+        en: "Three screens of the Ortopedia Para Ti home page on mobile",
+      },
+    },
+    {
       src: "/projects/ortopedia-para-ti/ficha-producto-hero.webp",
       width: 1600,
       height: 1000,

@@ -18,6 +18,33 @@ export const bienestarSenior: CaseStudy = {
       },
     },
     {
+      src: "/projects/bienestar-senior/figma-home.webp",
+      width: 1440,
+      height: 1500,
+      alt: {
+        es: "Diseño en Figma de la home de Bienestar Senior en escritorio",
+        en: "Figma design of the Bienestar Senior home page on desktop",
+      },
+    },
+    {
+      src: "/projects/bienestar-senior/figma-producto.webp",
+      width: 1440,
+      height: 1500,
+      alt: {
+        es: "Diseño en Figma de la ficha de producto de una silla de ruedas",
+        en: "Figma design of the product page for a wheelchair",
+      },
+    },
+    {
+      src: "/projects/bienestar-senior/figma-mobile.webp",
+      width: 1600,
+      height: 1094,
+      alt: {
+        es: "Tres pantallas de la home de Bienestar Senior en móvil",
+        en: "Three screens of the Bienestar Senior home page on mobile",
+      },
+    },
+    {
       src: "/projects/bienestar-senior/mobile.webp",
       width: 739,
       height: 1600,

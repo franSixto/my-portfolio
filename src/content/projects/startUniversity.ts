@@ -14,6 +14,69 @@ export const startUniversity: CaseStudy = {
       },
     },
     {
+      src: "/projects/start-university/research-journey-map.webp",
+      width: 1600,
+      height: 1482,
+      alt: {
+        es: "User journey map del portal del estudiante: ocho etapas, de la búsqueda a la inscripción, con las emociones de cada persona y oportunidades de mejora",
+        en: "User journey map of the student portal: eight stages, from search to enrollment, with each persona’s emotions and improvement opportunities",
+      },
+    },
+    {
+      src: "/projects/start-university/research-persona-ruben.webp",
+      width: 1600,
+      height: 845,
+      alt: {
+        es: "Persona Rubén, 36, especialista en soporte: biografía, necesidades y puntos débiles",
+        en: "Persona Rubén, 36, IT support specialist: biography, needs and pain points",
+      },
+    },
+    {
+      src: "/projects/start-university/research-persona-saanvi.webp",
+      width: 1600,
+      height: 883,
+      alt: {
+        es: "Persona Saanvi, 19, estudiante: biografía, necesidades y puntos débiles",
+        en: "Persona Saanvi, 19, student: biography, needs and pain points",
+      },
+    },
+    {
+      src: "/projects/start-university/research-persona-kiara.webp",
+      width: 1600,
+      height: 883,
+      alt: {
+        es: "Persona Kiara, 51, abogada: biografía, necesidades y puntos débiles",
+        en: "Persona Kiara, 51, lawyer: biography, needs and pain points",
+      },
+    },
+    {
+      src: "/projects/start-university/portal-sitemap.webp",
+      width: 1600,
+      height: 827,
+      alt: {
+        es: "Sitemap del portal del estudiante: admisión, documentos, compras, materias, FAQs, contacto, trayectoria y descargas",
+        en: "Student portal sitemap: admission, documents, purchases, courses, FAQs, contact, academic record and downloads",
+      },
+    },
+    {
+      src: "/projects/start-university/portal-userflow-admision.webp",
+      width: 1600,
+      height: 1297,
+      alt: {
+        es: "User flow de admisión del portal del estudiante, con sus decisiones y caminos alternativos",
+        en: "Admission user flow of the student portal, with its decisions and alternative paths",
+      },
+    },
+    {
+      src: "/projects/start-university/portal-userflow-pago.webp",
+      width: 1600,
+      height: 883,
+      alt: {
+        es: "User flow de compra y pago de cursos en el portal de Saint Leo",
+        en: "Course purchase and payment user flow in the Saint Leo portal",
+      },
+    },
+    {
       src: "/projects/start-university/agm.webp",
       width: 1366,
       height: 792,
