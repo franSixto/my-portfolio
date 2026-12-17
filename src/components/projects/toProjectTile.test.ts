@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { getCaseStudy } from "@/content/projects";
+import { CASE_STUDIES, getCaseStudy, getFeatureImage } from "@/content/projects";
 import { PROJECTS_LABELS } from "@/content/projects/labels";
 import { toProjectTile } from "./toProjectTile";
 
@@ -19,11 +19,12 @@ describe("toProjectTile", () => {
     }
   });
 
-  it("uses the typographic cover for every case, never a real screenshot", () => {
-    for (const slug of ["start-university", "rexia"]) {
-      const study = getCaseStudy(slug)!;
-      expect(toProjectTile(study, "es").image).toEqual({ src: study.cover.src, alt: study.es.coverAlt });
-      expect(toProjectTile(study, "en").image?.alt).toBe(study.en.coverAlt);
+  it("shows real work on every tile: the case's feature image, with its alt text per locale", () => {
+    for (const study of CASE_STUDIES) {
+      const feature = getFeatureImage(study)!;
+      expect(toProjectTile(study, "es").image, study.slug).toEqual({ src: feature.src, alt: feature.alt.es });
+      expect(toProjectTile(study, "en").image?.alt).toBe(feature.alt.en);
+      expect(toProjectTile(study, "es").image?.src).not.toBe(study.cover.src);
     }
   });
 });

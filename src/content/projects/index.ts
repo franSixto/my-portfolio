@@ -12,23 +12,40 @@ import { viveroYvyra } from "./viveroYvyra";
 import { officinaArtis } from "./officinaArtis";
 import { sixtoVanGarret } from "./sixtoVanGarret";
 import { startUniversity } from "./startUniversity";
-import type { CaseCopy, CaseStudy } from "./types";
+import { sixtickers } from "./sixtickers";
+import { cartelRoyalEnfield } from "./cartelRoyalEnfield";
+import { tapaNovelaZapatosCocodrilo } from "./tapaNovelaZapatosCocodrilo";
+import type { CaseCopy, CaseStudy, GalleryImage } from "./types";
 
 /** Display order of the projects list. */
 export const CASE_STUDIES: readonly CaseStudy[] = [
-  startUniversity,
+  sixtickers,
   rexia,
   businessADay,
-  deepCreekSolutions,
+  apexAmerica,
+  startUniversity,
   autocityGrupoTagle,
+  deepCreekSolutions,
+  cartelRoyalEnfield,
+  viveroYvyra,
   bienestarSenior,
   ortopediaParaTi,
   consultoraPrisma,
-  viveroYvyra,
   sixtoVanGarret,
   officinaArtis,
-  apexAmerica,
+  tapaNovelaZapatosCocodrilo,
 ];
+
+/** The real-work image that represents a case: its own feature, or the first gallery piece. */
+export function getFeatureImage(study: CaseStudy): GalleryImage | null {
+  return study.feature ?? study.gallery?.[0] ?? null;
+}
+
+/** Gallery pieces left to show below the case, without the one already used as its feature. */
+export function getGalleryAfterFeature(study: CaseStudy): GalleryImage[] {
+  const gallery = study.gallery ?? [];
+  return study.feature ? gallery : gallery.slice(1);
+}
 
 export function getCaseSlugs(): string[] {
   return CASE_STUDIES.map((study) => study.slug);
@@ -51,4 +68,4 @@ export function getRelatedCases(slug: string, locale: Locale): { slug: string; t
   });
 }
 
-export type { CaseBlock, CaseCopy, CaseStudy } from "./types";
+export type { CaseBlock, CaseCopy, CaseStudy, GalleryImage } from "./types";

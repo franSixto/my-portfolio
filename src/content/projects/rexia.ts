@@ -26,6 +26,123 @@ export const rexia: CaseStudy = {
         en: "Retia's website, a Rexia product, on desktop and mobile",
       },
     },
+    {
+      src: "/projects/rexia/rexia-muro.webp",
+      width: 1536,
+      height: 1024,
+      alt: {
+        es: "Logo de Rexia aplicado a la pared de una oficina",
+        en: "Rexia logo applied to an office wall",
+      },
+    },
+    {
+      src: "/projects/rexia/rexia-banner.webp",
+      width: 758,
+      height: 1600,
+      alt: {
+        es: "Banner vertical de Rexia",
+        en: "Rexia vertical banner",
+      },
+    },
+    {
+      src: "/projects/rexia/rexia-linkedin.webp",
+      width: 1600,
+      height: 271,
+      alt: {
+        es: "Portada de LinkedIn de Rexia",
+        en: "Rexia LinkedIn cover",
+      },
+    },
+    {
+      src: "/projects/rexia/rexia-stickers.webp",
+      width: 1600,
+      height: 448,
+      alt: {
+        es: "Plancha de stickers de Rexia",
+        en: "Rexia sticker sheet",
+      },
+    },
+    {
+      src: "/projects/rexia/rexia-luma.webp",
+      width: 1000,
+      height: 1000,
+      alt: {
+        es: "Pieza digital de Rexia sobre fondo negro",
+        en: "Rexia digital piece on a black background",
+      },
+    },
+    {
+      src: "/projects/rexia/retia-web.webp",
+      width: 1400,
+      height: 1050,
+      alt: {
+        es: "Sitio web de Retia en una notebook",
+        en: "Retia website on a laptop",
+      },
+    },
+    {
+      src: "/projects/rexia/retia-cartel.webp",
+      width: 1600,
+      height: 1067,
+      alt: {
+        es: "Cartel de Retia en la vía pública",
+        en: "Retia billboard on the street",
+      },
+    },
+    {
+      src: "/projects/rexia/retia-manual.webp",
+      width: 1400,
+      height: 1050,
+      alt: {
+        es: "Manual de procedimientos con la identidad de Retia",
+        en: "Procedures manual with the Retia identity",
+      },
+    },
+    {
+      src: "/projects/rexia/retia-taza.webp",
+      width: 1400,
+      height: 1050,
+      alt: {
+        es: "Tazas con el logo de Retia",
+        en: "Mugs with the Retia logo",
+      },
+    },
+    {
+      src: "/projects/rexia/retia-ruta-1.webp",
+      width: 1000,
+      height: 750,
+      alt: {
+        es: "Exploración de logo de Retia: destello verde",
+        en: "Retia logo exploration: green sparkle",
+      },
+    },
+    {
+      src: "/projects/rexia/retia-ruta-2.webp",
+      width: 1000,
+      height: 750,
+      alt: {
+        es: "Exploración de logo de Retia: órbita",
+        en: "Retia logo exploration: orbit",
+      },
+    },
+    {
+      src: "/projects/rexia/retia-ruta-5.webp",
+      width: 1000,
+      height: 750,
+      alt: {
+        es: "Exploración de logo de Retia: pétalos en verde y amarillo",
+        en: "Retia logo exploration: green and yellow petals",
+      },
+    },
+    {
+      src: "/projects/rexia/retia-ruta-7.webp",
+      width: 1000,
+      height: 750,
+      alt: {
+        es: "Exploración de logo de Retia: hélice",
+        en: "Retia logo exploration: helix",
+      },
+    },
   ],
   es: {
     cardTitle: "Rexia: product design para un SaaS de salud",

@@ -15,11 +15,11 @@ export const projectsContent: Record<Locale, ProjectsContent> = {
     seo: {
       title: "Proyectos de diseño UX/UI y producto",
       description:
-        "Casos de estudio de diseño UX/UI y de producto, diseño y desarrollo web: plataformas educativas, SaaS de salud, sitios de marca y prototipos.",
+        "Casos de diseño UX/UI y de producto, diseño web y gráfico: plataformas educativas, SaaS de salud, un juego de cartas, señalética y carteles.",
     },
     h1: "Proyectos y casos de estudio",
     intro:
-      "Trabajo real en plataformas educativas, productos de salud y sitios para empresas. En cada caso cuento el contexto, mi rol, las decisiones que tomé y qué se entregó.",
+      "Productos digitales, sitios web y diseño gráfico, para clientes y en proyectos propios. En cada caso cuento el contexto, mi rol, las decisiones que tomé y qué se entregó.",
     empty: "No hay proyectos disponibles en este momento.",
     cta: { heading: "¿Tenés un proyecto parecido?", button: "Contame tu proyecto" },
   },
@@ -27,11 +27,11 @@ export const projectsContent: Record<Locale, ProjectsContent> = {
     seo: {
       title: "UX/UI & Product Design Projects",
       description:
-        "UX/UI and product design, web design and development case studies: education platforms, health SaaS, brand websites and prototypes.",
+        "UX/UI, product, web and graphic design case studies: education platforms, health SaaS, a card game, signage and posters.",
     },
     h1: "Projects and case studies",
     intro:
-      "Real work on education platforms, health products and business websites. Each case covers the context, my role, the decisions I made and what was delivered.",
+      "Digital products, websites and graphic design, for clients and in my own projects. Each case covers the context, my role, the decisions I made and what was delivered.",
     empty: "No projects available right now.",
     cta: { heading: "Working on something similar?", button: "Tell me about your project" },
   },

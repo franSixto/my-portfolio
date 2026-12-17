@@ -17,6 +17,24 @@ export const ortopediaParaTi: CaseStudy = {
         en: "Ortopedia Para Ti's published website on desktop and mobile",
       },
     },
+    {
+      src: "/projects/ortopedia-para-ti/ficha-producto-hero.webp",
+      width: 1600,
+      height: 1000,
+      alt: {
+        es: "Propuesta de rediseño de la ficha de producto: galería, precio y descripción",
+        en: "Redesign proposal for the product page: gallery, price and description",
+      },
+    },
+    {
+      src: "/projects/ortopedia-para-ti/ficha-producto-detalle.webp",
+      width: 1600,
+      height: 1083,
+      alt: {
+        es: "Propuesta de rediseño de la ficha de producto: beneficios, preguntas frecuentes y opiniones, con contenido de ejemplo",
+        en: "Redesign proposal for the product page: benefits, FAQ and reviews, with sample content",
+      },
+    },
   ],
   es: {
     cardTitle: "Ortopedia Para Ti: rediseño UX/UI de e-commerce",

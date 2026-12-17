@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import ProjectContent from "@/components/projects/ProjectContent";
 import CtaBand from "@/components/ui/CtaBand";
 import { PROJECTS_LABELS } from "@/content/projects/labels";
-import { getCaseStudy, getRelatedCases } from "@/content/projects";
+import { getCaseStudy, getFeatureImage, getGalleryAfterFeature, getRelatedCases } from "@/content/projects";
 import { buildMetaItems } from "@/content/projects/meta";
 import { CASE_SECTION_IDS } from "@/content/projects/types";
 import { SITE_URL, absoluteUrl, localizedPath, type Locale } from "@/i18n/routes";
@@ -32,6 +32,8 @@ export default function ProjectScreen({ locale, slug }: { locale: Locale; slug: 
   const labels = PROJECTS_LABELS[locale];
   const jsonLd = buildProjectJsonLd(slug, locale);
   const relatedCases = getRelatedCases(slug, locale);
+  const feature = getFeatureImage(study);
+  const gallery = getGalleryAfterFeature(study);
 
   const relatedLinks = [study.relatedService, study.secondaryService].flatMap((key, i) =>
     key
@@ -55,7 +57,7 @@ export default function ProjectScreen({ locale, slug }: { locale: Locale; slug: 
         title={copy.h1}
         lead={copy.cardSummary}
         crumbLabel={copy.cardTitle}
-        cover={{ ...study.cover, alt: copy.coverAlt }}
+        hero={feature ? { ...feature, alt: feature.alt[locale] } : { ...study.cover, alt: copy.coverAlt }}
         logo={study.logo && { ...study.logo, alt: copy.logoAlt ?? "" }}
         meta={buildMetaItems(copy.meta, locale, study.status)}
         links={(copy.links ?? []).map((link) => ({
@@ -67,10 +69,17 @@ export default function ProjectScreen({ locale, slug }: { locale: Locale; slug: 
           return blocks?.length ? [{ id, heading: labels.sections[id], blocks }] : [];
         })}
         gallery={
-          study.gallery?.length
+          gallery.length
             ? {
                 heading: labels.sections.gallery,
-                images: study.gallery.map(({ alt, ...image }) => ({ ...image, alt: alt[locale] })),
+                countLabel: labels.gallery.count(gallery.length),
+                labels: {
+                  enlarge: labels.gallery.enlarge,
+                  close: labels.gallery.close,
+                  previous: labels.gallery.previous,
+                  next: labels.gallery.next,
+                },
+                images: gallery.map(({ alt, ...image }) => ({ ...image, alt: alt[locale] })),
               }
             : undefined
         }

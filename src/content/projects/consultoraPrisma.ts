@@ -17,6 +17,24 @@ export const consultoraPrisma: CaseStudy = {
         en: "Consultora Prisma's published website on desktop and mobile",
       },
     },
+    {
+      src: "/projects/consultora-prisma/secciones.webp",
+      width: 1040,
+      height: 1600,
+      alt: {
+        es: "Secciones del sitio de Consultora Prisma en versión móvil",
+        en: "Consultora Prisma website sections on mobile",
+      },
+    },
+    {
+      src: "/projects/consultora-prisma/mobile.webp",
+      width: 739,
+      height: 1600,
+      alt: {
+        es: "Portada del sitio de Consultora Prisma en el celular",
+        en: "Consultora Prisma website home screen on a phone",
+      },
+    },
   ],
   es: {
     cardTitle: "Consultora Prisma: sitio web de investigación social",

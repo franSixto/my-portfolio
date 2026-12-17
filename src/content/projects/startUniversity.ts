@@ -13,6 +13,33 @@ export const startUniversity: CaseStudy = {
         en: "Collage of education websites and platforms designed at Start University",
       },
     },
+    {
+      src: "/projects/start-university/agm.webp",
+      width: 1366,
+      height: 792,
+      alt: {
+        es: "Sitio de Ana G. Méndez University en tres dispositivos",
+        en: "Ana G. Méndez University website on three devices",
+      },
+    },
+    {
+      src: "/projects/start-university/universidades-mexico.webp",
+      width: 1366,
+      height: 911,
+      alt: {
+        es: "Sitio de Universidades de México",
+        en: "Universidades de México website",
+      },
+    },
+    {
+      src: "/projects/start-university/agm-sitemap.webp",
+      width: 1600,
+      height: 1296,
+      alt: {
+        es: "Mapa del sitio de AGM, prototipo",
+        en: "AGM site map, prototype",
+      },
+    },
   ],
   logo: { src: "/projects/logo-startu.png", width: 410, height: 123 },
   relatedService: "serviceUxUi",

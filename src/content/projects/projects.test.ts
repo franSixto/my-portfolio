@@ -13,24 +13,27 @@ import { FEATURED_PROJECT_SLUGS } from "@/content/featuredProjects";
 import { serviceContent } from "@/content/services";
 import { SITE_NAME } from "@/i18n/seo";
 import { locales, routes } from "@/i18n/routes";
-import { CASE_STUDIES, getCaseCopy, getCaseSlugs, getCaseStudy, getRelatedCases } from "./index";
+import { CASE_STUDIES, getCaseCopy, getCaseSlugs, getCaseStudy, getFeatureImage, getRelatedCases } from "./index";
 import { CASE_SECTION_IDS, OPTIONAL_SECTION_IDS } from "./types";
 import { buildMetaItems } from "./meta";
 import { PROJECTS_LABELS } from "./labels";
 
 const EXPECTED_ORDER = [
-  "start-university",
+  "sixtickers",
   "rexia",
   "business-a-day",
-  "deep-creek-solutions",
+  "apex-america",
+  "start-university",
   "autocity-grupo-tagle",
+  "deep-creek-solutions",
+  "cartel-royal-enfield",
+  "vivero-yvyra",
   "bienestar-senior",
   "ortopedia-para-ti",
   "consultora-prisma",
-  "vivero-yvyra",
   "sixto-van-garret",
   "officina-artis",
-  "apex-america",
+  "tapa-novela-zapatos-cocodrilo",
 ];
 
 const TU_FORMS =
@@ -49,7 +52,7 @@ function collectStrings(value: unknown, out: string[] = []): string[] {
 }
 
 describe("case studies registry", () => {
-  it("lists the twelve cases in the approved order with unique slugs", () => {
+  it("lists the fifteen cases in the approved order with unique slugs", () => {
     expect(getCaseSlugs()).toEqual(EXPECTED_ORDER);
     expect(new Set(getCaseSlugs()).size).toBe(CASE_STUDIES.length);
   });
@@ -442,5 +445,86 @@ describe("Business a Day case", () => {
   it("does not name the AI model, database or auth provider", () => {
     for (const t of [...collectStrings(study().es), ...collectStrings(study().en)])
       expect(t).not.toMatch(/OpenAI|Gemini|Supabase|Firebase|Postgres|Prisma|Clerk|Auth0|NextAuth/);
+  });
+});
+
+describe("feature images and order", () => {
+  it("gives every case a landscape feature image of real work, never the typographic cover", () => {
+    for (const study of CASE_STUDIES) {
+      const feature = getFeatureImage(study);
+      expect(feature, study.slug).not.toBeNull();
+      expect(feature!.src).not.toMatch(/\/projects\/covers\//);
+      expect(existsSync(`public${feature!.src}`), feature!.src).toBe(true);
+      expect({ w: feature!.width, h: feature!.height }, feature!.src).toEqual(sharpSizeOf(`public${feature!.src}`));
+      expect(feature!.width / feature!.height, study.slug).toBeGreaterThanOrEqual(1.3);
+      for (const locale of locales) expect(feature!.alt[locale].length, `${study.slug}.${locale}`).toBeGreaterThan(10);
+    }
+  });
+
+  it("builds composite features only from the case's own pieces, shown in its gallery", () => {
+    const COMPOSITES: Record<string, string> = {
+      "tapa-novela-zapatos-cocodrilo": "/projects/tapa-novela-zapatos-cocodrilo/novela-destacada.webp",
+    };
+    for (const [slug, src] of Object.entries(COMPOSITES)) {
+      const study = getCaseStudy(slug)!;
+      expect(study.feature?.src, slug).toBe(src);
+      expect(study.gallery?.map((g) => g.src)).not.toContain(src);
+    }
+  });
+
+  it("opens Apex with a sharp piece and no repeated images", () => {
+    const gallery = getCaseStudy("apex-america")!.gallery!;
+    expect(gallery[0].src).toBe("/projects/apex-america/apex-tarjetas.webp");
+    expect(gallery.map((g) => g.src)).not.toContain("/projects/apex-america/apex-remera.webp");
+    for (const study of CASE_STUDIES) {
+      const srcs = (study.gallery ?? []).map((g) => g.src);
+      expect(new Set(srcs).size, study.slug).toBe(srcs.length);
+    }
+  });
+
+  it("lists the strongest cases first", () => {
+    expect(getCaseSlugs().slice(0, 6)).toEqual([
+      "sixtickers",
+      "rexia",
+      "business-a-day",
+      "apex-america",
+      "start-university",
+      "autocity-grupo-tagle",
+    ]);
+  });
+});
+
+describe("portfolio piece cases", () => {
+  const LEADS: Record<string, { lead: string; count: number }> = {
+    sixtickers: { lead: "six-home", count: 17 },
+    "cartel-royal-enfield": { lead: "royal-final", count: 10 },
+    "tapa-novela-zapatos-cocodrilo": { lead: "libro-tapa", count: 6 },
+  };
+
+  it("opens each gallery with its strongest piece, in its own folder, within 1600px", () => {
+    for (const [slug, { lead, count }] of Object.entries(LEADS)) {
+      const gallery = getCaseStudy(slug)!.gallery!;
+      expect(gallery, slug).toHaveLength(count);
+      expect(gallery[0].src).toBe(`/projects/${slug}/${lead}.webp`);
+      for (const img of gallery) {
+        expect(img.src).toMatch(new RegExp(`^/projects/${slug}/[a-z0-9-]+\\.webp$`));
+        expect(Math.max(img.width, img.height)).toBeLessThanOrEqual(1600);
+        const real = sharpSizeOf(`public${img.src}`);
+        expect({ w: img.width, h: img.height }, img.src).toEqual(real);
+      }
+    }
+  });
+
+  it("links Sixtickers to the game and states the AI assistance", () => {
+    const study = getCaseStudy("sixtickers")!;
+    expect(study.es.links?.map((l) => l.href)).toEqual(["https://sixtickers.vercel.app"]);
+    expect(study.es.links?.[0].label).toBe("Jugar a Sixtickers");
+    expect(study.en.links?.[0].label).toBe("Play Sixtickers");
+    expect(collectStrings(study.es.sections).join(" ")).toMatch(/asistid[oa]s? con IA/);
+    expect(collectStrings(study.en.sections).join(" ")).toMatch(/AI-assisted/);
+  });
+
+  it("relates Royal Enfield to Grupo Tagle", () => {
+    expect(getCaseStudy("cartel-royal-enfield")?.relatedCases).toEqual(["autocity-grupo-tagle"]);
   });
 });

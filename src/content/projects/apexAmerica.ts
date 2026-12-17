@@ -5,12 +5,174 @@ export const apexAmerica: CaseStudy = {
   cover: { src: "/projects/covers/apex-america.webp", width: 1600, height: 900 },
   gallery: [
     {
+      src: "/projects/apex-america/apex-tarjetas.webp",
+      width: 1500,
+      height: 1125,
+      alt: {
+        es: "Tarjetas personales de Apex America",
+        en: "Business cards for Apex America",
+      },
+    },
+    {
+      src: "/projects/apex-america/apex-chapa.webp",
+      width: 1200,
+      height: 1055,
+      alt: {
+        es: "Cartel corpóreo de chapa de Apex",
+        en: "Dimensional sheet-metal sign for Apex",
+      },
+    },
+    {
+      src: "/projects/apex-america/apex-vino.webp",
+      width: 1280,
+      height: 1600,
+      alt: {
+        es: "Etiqueta de vino para el Día del Padre",
+        en: "Wine label for Father's Day",
+      },
+    },
+    {
+      src: "/projects/apex-america/apex-tote.webp",
+      width: 1127,
+      height: 1500,
+      alt: {
+        es: "Bolsa de tela de Apex",
+        en: "Apex tote bag",
+      },
+    },
+    {
+      src: "/projects/apex-america/apex-bolsa.webp",
+      width: 1200,
+      height: 1298,
+      alt: {
+        es: "Bolsa de cumpleaños de Apex",
+        en: "Apex birthday bag",
+      },
+    },
+    {
+      src: "/projects/apex-america/apex-embarque.webp",
+      width: 1400,
+      height: 1025,
+      alt: {
+        es: "Tarjetas de embarque para una mudanza de oficina",
+        en: "Boarding passes for an office move",
+      },
+    },
+    {
+      src: "/projects/apex-america/apex-ascensor.webp",
+      width: 960,
+      height: 926,
+      alt: {
+        es: "Propuesta de ploteo para el ascensor de carga",
+        en: "Vinyl wrap proposal for the freight elevator",
+      },
+    },
+    {
+      src: "/projects/apex-america/apex-ventanas.webp",
+      width: 1280,
+      height: 720,
+      alt: {
+        es: "Propuesta de vinilo tipográfico para ventanas",
+        en: "Typographic window vinyl proposal",
+      },
+    },
+    {
+      src: "/projects/apex-america/apex-diac.webp",
+      width: 960,
+      height: 1600,
+      alt: {
+        es: "Tótem de bienvenida del Día C",
+        en: "Welcome totem for Día C",
+      },
+    },
+    {
+      src: "/projects/apex-america/apex-puerta-3.webp",
+      width: 1050,
+      height: 700,
+      alt: {
+        es: "Puertas de baño con pictogramas",
+        en: "Restroom doors with pictograms",
+      },
+    },
+    {
+      src: "/projects/apex-america/apex-piso-1.webp",
+      width: 1600,
+      height: 246,
+      alt: {
+        es: "Señalética de pisos: Piso 1, dinámicos",
+        en: "Floor signage: Floor 1, dynamic",
+      },
+    },
+    {
       src: "/projects/apex-projects.webp",
       width: 1600,
       height: 900,
       alt: {
-        es: "Piezas de comunicación y señalética para Apex America",
-        en: "Communication pieces and signage for Apex America",
+        es: "Remeras de la maratón solidaria Acordonarse y papelería de Apex",
+        en: "T-shirts for the Acordonarse charity run and Apex stationery",
+      },
+    },
+    {
+      src: "/projects/apex-america/aco18-revolucion.webp",
+      width: 1500,
+      height: 1061,
+      alt: {
+        es: "Afiche Empezá tu revolución, Acordonarse 2018",
+        en: "Poster Empezá tu revolución, Acordonarse 2018",
+      },
+    },
+    {
+      src: "/projects/apex-america/aco17-afiche.webp",
+      width: 1000,
+      height: 1300,
+      alt: {
+        es: "Afiche de la maratón solidaria 2017",
+        en: "Charity run poster, 2017",
+      },
+    },
+    {
+      src: "/projects/apex-america/yosumo-afiche.webp",
+      width: 1100,
+      height: 1522,
+      alt: {
+        es: "Afiche de la maratón solidaria, campaña #YoSumo",
+        en: "Charity run poster, #YoSumo campaign",
+      },
+    },
+    {
+      src: "/projects/apex-america/night-fecha.webp",
+      width: 900,
+      height: 1600,
+      alt: {
+        es: "Apex Night: tótem con las fechas de cada ciudad",
+        en: "Apex Night: totem with the dates for each city",
+      },
+    },
+    {
+      src: "/projects/apex-america/quince-2.webp",
+      width: 1128,
+      height: 1600,
+      alt: {
+        es: "Afiche de los 15 años de Apex para Brasil",
+        en: "Poster for Apex's 15th anniversary in Brazil",
+      },
+    },
+    {
+      src: "/projects/apex-america/open-1.webp",
+      width: 1500,
+      height: 1470,
+      alt: {
+        es: "Marca Open House 2016",
+        en: "Open House 2016 brand mark",
+      },
+    },
+    {
+      src: "/projects/apex-america/open-5.webp",
+      width: 1131,
+      height: 1600,
+      alt: {
+        es: "Propuesta de afiche Open House con papel calado, 2018",
+        en: "Open House poster proposal with cut-paper effect, 2018",
       },
     },
   ],

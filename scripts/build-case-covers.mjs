@@ -122,6 +122,60 @@ const ART = {
         return line(x, y, x - 10, y - 120 + 60 * t, p.rule) + line(x, y, x + 120 - 40 * t, y + 30, p.rule);
       })
       .join(""),
+  // Sixtickers: a fanned hand of cards, one of them holographic.
+  cards: (p) =>
+    [-24, -12, 0, 12, 24]
+      .map((a, i) => {
+        const c = i === 3 ? p.accent : p.rule;
+        return `<g transform="rotate(${a} 1200 640)">` + box(1110, 200, 180, 270, c, i === 3 ? 4 : 3, 14) + ring(1200, 300, 36, c) + line(1140, 400, 1260, 400, c) + `</g>`;
+      })
+      .join(""),
+  // Beaux: the curve of the letter b growing into a graphic system.
+  curve: (p) =>
+    line(1000, 190, 1000, 560, p.rule, 4) +
+    `<path d="M1000 400 a105 105 0 1 1 0 160" fill="none" stroke="${p.accent}" stroke-width="5"/>` +
+    `<path d="M1000 330 a175 175 0 1 1 0 300" fill="none" stroke="${p.rule}" stroke-width="3"/>` +
+    `<path d="M1000 260 a245 245 0 1 1 0 440" fill="none" stroke="${p.rule}" stroke-width="3"/>`,
+  // Cartel Royal Enfield: a roadside billboard on its post.
+  billboard: (p) =>
+    box(930, 190, 560, 250, p.rule) +
+    box(960, 220, 500, 190, p.accent, 4) +
+    line(1050, 440, 1050, 600, p.rule) + line(1370, 440, 1370, 600, p.rule) +
+    line(880, 600, 1540, 600, p.rule) +
+    line(1130, 600, 1180, 660, p.rule) + line(1250, 600, 1250, 660, p.rule) + line(1370, 600, 1320, 660, p.rule),
+  // Suabel: "we look different / we are the same", two halves split by a wave.
+  split: (p) =>
+    box(960, 190, 520, 370, p.rule) +
+    `<path d="M1220 190 C1160 280 1280 470 1220 560" fill="none" stroke="${p.accent}" stroke-width="5"/>` +
+    line(1000, 300, 1150, 300, p.rule) + line(1000, 340, 1120, 340, p.rule) +
+    line(1290, 420, 1440, 420, p.rule) + line(1310, 460, 1440, 460, p.rule),
+  // Identidades de marca: a sheet of small marks, one highlighted.
+  marks: (p) =>
+    [0, 1, 2, 3, 4, 5]
+      .map((i) => {
+        const x = 960 + (i % 3) * 170;
+        const y = 210 + Math.floor(i / 3) * 190;
+        const c = i === 4 ? p.accent : p.rule;
+        const w = i === 4 ? 4 : 3;
+        const shape = [ring(x + 60, y + 60, 50, c, w), box(x + 10, y + 10, 100, 100, c, w, 12), poly(`${x + 60},${y + 8} ${x + 112},${y + 110} ${x + 8},${y + 110}`, c, w), poly(`${x + 60},${y + 8} ${x + 112},${y + 60} ${x + 60},${y + 112} ${x + 8},${y + 60}`, c, w), ring(x + 60, y + 60, 50, c, w) + ring(x + 60, y + 60, 22, c, w), box(x + 10, y + 40, 100, 40, c, w, 20)][i];
+        return shape;
+      })
+      .join(""),
+  // FEFO: a round sticker with four colored tails.
+  sticker: (p) =>
+    ring(1200, 400, 130, p.accent, 5) + ring(1200, 400, 150, p.rule) +
+    [[1060, 250], [1340, 250], [1060, 550], [1340, 550]].map(([x, y]) => line(1200, 400, x, y, p.rule, 4)).join("") +
+    [[1060, 250], [1340, 250], [1060, 550], [1340, 550]].map(([x, y]) => ring(x, y, 22, p.rule)).join(""),
+  // Tapa de novela: a book cover inside a ring of flowers.
+  frame: (p) =>
+    box(1020, 170, 360, 480, p.rule) +
+    box(1040, 190, 320, 440, p.rule) +
+    ring(1200, 410, 120, p.accent, 4) +
+    Array.from({ length: 10 }, (_, i) => {
+      const a = (i / 10) * Math.PI * 2;
+      return ring(1200 + 120 * Math.cos(a), 410 + 120 * Math.sin(a), 14, i === 2 ? p.accent : p.rule);
+    }).join("") +
+    line(1090, 570, 1310, 570, p.rule),
 };
 
 const COVERS = [
@@ -137,6 +191,9 @@ const COVERS = [
   { slug: "business-a-day", title: ["Business", "a Day"], category: "Producto propio · UX/UI · Desarrollo con IA", palette: "dark", art: "idea" },
   { slug: "consultora-prisma", title: ["Consultora", "Prisma"], category: "Diseño web · Desarrollo web", palette: "paper", art: "prism" },
   { slug: "vivero-yvyra", title: ["Vivero", "Yvyrá"], category: "UX/UI · Desarrollo full-stack · CMS a medida", palette: "pine", art: "leaf" },
+  { slug: "sixtickers", title: ["Sixtickers"], category: "Juego de cartas · Diseño de producto · UX/UI", palette: "dark", art: "cards" },
+  { slug: "cartel-royal-enfield", title: ["Cartel", "Royal Enfield"], category: "Diseño gráfico · Cartel de ruta", palette: "dark", art: "billboard" },
+  { slug: "tapa-novela-zapatos-cocodrilo", title: ["Tapa de novela", "Zapatos de cocodrilo"], category: "Diseño gráfico · Tapa y contratapa", palette: "dark", art: "frame" },
 ];
 
 const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");

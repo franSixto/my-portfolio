@@ -17,6 +17,24 @@ export const viveroYvyra: CaseStudy = {
         en: "Vivero Yvyrá's published website on desktop and mobile",
       },
     },
+    {
+      src: "/projects/vivero-yvyra/secciones.webp",
+      width: 1040,
+      height: 1600,
+      alt: {
+        es: "Secciones del sitio de Vivero Yvyrá en versión móvil",
+        en: "Vivero Yvyrá website sections on mobile",
+      },
+    },
+    {
+      src: "/projects/vivero-yvyra/mobile.webp",
+      width: 739,
+      height: 1600,
+      alt: {
+        es: "Portada del sitio de Vivero Yvyrá en el celular",
+        en: "Vivero Yvyrá website home screen on a phone",
+      },
+    },
   ],
   es: {
     cardTitle: "Vivero Yvyrá: catálogo botánico y CMS a medida",

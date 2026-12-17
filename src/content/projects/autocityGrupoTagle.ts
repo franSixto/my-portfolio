@@ -13,6 +13,87 @@ export const autocityGrupoTagle: CaseStudy = {
         en: "Websites for Autocity and Grupo Tagle brands",
       },
     },
+    {
+      src: "/projects/autocity-grupo-tagle/auto-mac.webp",
+      width: 1000,
+      height: 737,
+      alt: {
+        es: "Inicio de Autocity en una notebook",
+        en: "Autocity home page on a laptop",
+      },
+    },
+    {
+      src: "/projects/autocity-grupo-tagle/auto-ficha.webp",
+      width: 957,
+      height: 1400,
+      alt: {
+        es: "Ficha de un auto",
+        en: "Vehicle detail page",
+      },
+    },
+    {
+      src: "/projects/autocity-grupo-tagle/auto-comparador.webp",
+      width: 946,
+      height: 1400,
+      alt: {
+        es: "Comparador de autos",
+        en: "Vehicle comparison page",
+      },
+    },
+    {
+      src: "/projects/autocity-grupo-tagle/auto-cel.webp",
+      width: 457,
+      height: 900,
+      alt: {
+        es: "Cotización de Autocity en el celular",
+        en: "Autocity quote screen on a phone",
+      },
+    },
+    {
+      src: "/projects/autocity-grupo-tagle/moto-mac.webp",
+      width: 1000,
+      height: 623,
+      alt: {
+        es: "Sitio de Motoplex",
+        en: "Motoplex website",
+      },
+    },
+    {
+      src: "/projects/autocity-grupo-tagle/royal-mac.webp",
+      width: 1000,
+      height: 623,
+      alt: {
+        es: "Sitio de Royal Enfield",
+        en: "Royal Enfield website",
+      },
+    },
+    {
+      src: "/projects/autocity-grupo-tagle/terron-mac.webp",
+      width: 1000,
+      height: 623,
+      alt: {
+        es: "Sitio de El Terrón Golf",
+        en: "El Terrón Golf website",
+      },
+    },
+    {
+      src: "/projects/autocity-grupo-tagle/scratch-mac.webp",
+      width: 1000,
+      height: 623,
+      alt: {
+        es: "Sitio de hotelería del Grupo Tagle",
+        en: "Grupo Tagle hospitality website",
+      },
+    },
+    {
+      src: "/projects/autocity-grupo-tagle/royal-final.webp",
+      width: 1600,
+      height: 813,
+      alt: {
+        es: "Arte final del cartel de Royal Enfield",
+        en: "Final artwork for the Royal Enfield billboard",
+      },
+    },
   ],
   logo: { src: "/projects/logo-autocity.svg", width: 94, height: 25 },
   relatedService: "serviceWebDesign",

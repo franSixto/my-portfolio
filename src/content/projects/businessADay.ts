@@ -15,6 +15,24 @@ export const businessADay: CaseStudy = {
         en: "Business a Day's published website on desktop and mobile",
       },
     },
+    {
+      src: "/projects/business-a-day/post-final.webp",
+      width: 1200,
+      height: 628,
+      alt: {
+        es: "Publicación para redes sociales de Business a Day",
+        en: "Business a Day social media post",
+      },
+    },
+    {
+      src: "/projects/business-a-day/og-image.webp",
+      width: 1200,
+      height: 675,
+      alt: {
+        es: "Imagen para compartir el sitio de Business a Day, con el nombre sobre un patrón naranja",
+        en: "Business a Day sharing image, with the name over an orange pattern",
+      },
+    },
   ],
   es: {
     cardTitle: "Business a Day: una idea de negocio con IA por día",

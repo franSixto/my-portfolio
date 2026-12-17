@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
+import GalleryLightbox, { type GalleryProps } from "@/components/projects/GalleryLightbox";
 import ButtonLink from "@/components/ui/ButtonLink";
 import Container from "@/components/ui/Container";
 import Heading from "@/components/ui/Heading";
@@ -14,12 +15,13 @@ export type ProjectContentProps = {
   title: string;
   lead: string;
   crumbLabel: string;
-  cover: { src: string; width: number; height: number; alt: string };
+  /** Real work shown under the title: the case's feature image. */
+  hero: { src: string; width: number; height: number; alt: string };
   logo?: { src: string; width: number; height: number; alt: string };
   meta: { label: string; value: string }[];
   links: { label: string; href: string; ariaLabel: string; note?: string }[];
   sections: { id: string; heading: string; blocks: CaseBlock[] }[];
-  gallery?: { heading: string; images: { src: string; width: number; height: number; alt: string }[] };
+  gallery?: GalleryProps;
   relatedCases?: { heading: string; links: { href: string; label: string }[] };
   related: {
     heading: string;
@@ -49,7 +51,7 @@ export default function ProjectContent({
   title,
   lead,
   crumbLabel,
-  cover,
+  hero,
   logo,
   meta,
   links,
@@ -65,13 +67,13 @@ export default function ProjectContent({
       <Container>
         <div className="overflow-hidden rounded-[var(--radius-media)] bg-surface">
           <Image
-            src={cover.src}
-            alt={cover.alt}
-            width={cover.width}
-            height={cover.height}
+            src={hero.src}
+            alt={hero.alt}
+            width={hero.width}
+            height={hero.height}
             priority
             sizes="(min-width: 1360px) 1264px, (min-width: 768px) calc(100vw - 4rem), calc(100vw - 2.5rem)"
-            className="h-auto w-full"
+            className="h-auto max-h-[82vh] w-full object-cover"
           />
         </div>
       </Container>
@@ -136,28 +138,6 @@ export default function ProjectContent({
               </section>
             ))}
 
-            {gallery && (
-              <section aria-labelledby="case-gallery" className="mt-14" {...revealProps("up")}>
-                <Heading as="h2" size="h3" id="case-gallery">
-                  {gallery.heading}
-                </Heading>
-                <ul className="mt-5 space-y-6">
-                  {gallery.images.map((image) => (
-                    <li key={image.src} className="overflow-hidden rounded-[var(--radius-media)] bg-surface">
-                      <Image
-                        src={image.src}
-                        alt={image.alt}
-                        width={image.width}
-                        height={image.height}
-                        sizes="(min-width: 1024px) 68ch, calc(100vw - 2.5rem)"
-                        className="h-auto w-full"
-                      />
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            )}
-
             {relatedCases && (
               <section aria-labelledby="case-related-cases" className="mt-14" {...revealProps("up")}>
                 <Heading as="h2" size="h3" id="case-related-cases">
@@ -191,6 +171,12 @@ export default function ProjectContent({
           </div>
         </div>
       </Container>
+
+      {gallery && (
+        <Container>
+          <GalleryLightbox {...gallery} />
+        </Container>
+      )}
     </>
   );
 }

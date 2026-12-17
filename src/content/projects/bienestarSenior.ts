@@ -17,6 +17,33 @@ export const bienestarSenior: CaseStudy = {
         en: "Bienestar Senior's published website on desktop and mobile",
       },
     },
+    {
+      src: "/projects/bienestar-senior/mobile.webp",
+      width: 739,
+      height: 1600,
+      alt: {
+        es: "Inicio del sitio de Bienestar Senior en el celular",
+        en: "Bienestar Senior home screen on a phone",
+      },
+    },
+    {
+      src: "/projects/bienestar-senior/banner-312.webp",
+      width: 1600,
+      height: 446,
+      alt: {
+        es: "Banner promocional propuesto: movilidad accesible",
+        en: "Proposed promotional banner: accessible mobility",
+      },
+    },
+    {
+      src: "/projects/bienestar-senior/banner-313.webp",
+      width: 1600,
+      height: 446,
+      alt: {
+        es: "Banner promocional propuesto: regalería",
+        en: "Proposed promotional banner: gift items",
+      },
+    },
   ],
   es: {
     cardTitle: "Bienestar Senior: rediseño UX/UI de e-commerce",

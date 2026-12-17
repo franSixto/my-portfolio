@@ -13,6 +13,15 @@ export const sixtoVanGarret: CaseStudy = {
         en: "Sixto Van Garret online store",
       },
     },
+    {
+      src: "/projects/sixto-van-garret/garret.webp",
+      width: 1366,
+      height: 912,
+      alt: {
+        es: "Tienda online de Sixto Van Garret en notebook, tablet y celular",
+        en: "Sixto Van Garret online store on a laptop, tablet and phone",
+      },
+    },
   ],
   logo: { src: "/projects/logo-sixto-van-garret.png", width: 400, height: 130 },
   relatedService: "serviceWebDesign",

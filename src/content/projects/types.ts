@@ -80,8 +80,8 @@ export type CaseStudy = {
   slug: string;
   /**
    * Generated typographic cover (1600x900, `/projects/covers/<slug>.webp`, built by
-   * `scripts/build-case-covers.mjs`). It is the case's face: listings, related cards,
-   * the case header and social previews. Never a screenshot.
+   * `scripts/build-case-covers.mjs`). Used for social previews and structured data;
+   * listings and the case header show the feature image instead. Never a screenshot.
    */
   cover: CaseImage;
   logo?: CaseImage;
@@ -94,6 +94,12 @@ export type CaseStudy = {
    * To add one: drop the file in `public/projects/`, append `{ src, width, height, alt: { es, en } }`.
    */
   gallery?: GalleryImage[];
+  /**
+   * Real-work image (landscape, 16:9 at best) for listing tiles and the case header.
+   * Set it only when no gallery piece works as one, e.g. a board composed from the case's own
+   * portrait pieces; otherwise the first gallery image is used and the gallery starts after it.
+   */
+  feature?: GalleryImage;
   /** Slugs of other cases to link as "related projects". */
   relatedCases?: string[];
 } & Record<Locale, CaseCopy>;

@@ -19,6 +19,13 @@ export const PROJECTS_LABELS: Record<
       status: string;
     };
     externalSuffix: string;
+    gallery: {
+      count: (n: number) => string;
+      enlarge: string;
+      close: string;
+      previous: string;
+      next: string;
+    };
     allProjects: string;
     /** Link text to a service page, by route key. */
     serviceLink: Partial<Record<RouteKey, string>>;
@@ -58,6 +65,13 @@ export const PROJECTS_LABELS: Record<
       kind: "Tipo",
       service: "Servicio",
       status: "Estado",
+    },
+    gallery: {
+      count: (n) => `${n} ${n === 1 ? "pieza" : "piezas"}`,
+      enlarge: "Ampliar",
+      close: "Cerrar",
+      previous: "Anterior",
+      next: "Siguiente",
     },
     externalSuffix: "(se abre en una pestaña nueva)",
     allProjects: "Ver todos los proyectos",
@@ -104,6 +118,13 @@ export const PROJECTS_LABELS: Record<
       kind: "Type",
       service: "Service",
       status: "Status",
+    },
+    gallery: {
+      count: (n) => `${n} ${n === 1 ? "piece" : "pieces"}`,
+      enlarge: "Enlarge",
+      close: "Close",
+      previous: "Previous",
+      next: "Next",
     },
     externalSuffix: "(opens in a new tab)",
     allProjects: "See all projects",

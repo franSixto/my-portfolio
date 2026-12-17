@@ -13,6 +13,42 @@ export const deepCreekSolutions: CaseStudy = {
         en: "Screens from products designed at Deep Creek Solutions",
       },
     },
+    {
+      src: "/projects/deep-creek-solutions/retia-clinical.webp",
+      width: 1600,
+      height: 1600,
+      alt: {
+        es: "Retia Clinical en notebook y celular",
+        en: "Retia Clinical on a laptop and a phone",
+      },
+    },
+    {
+      src: "/projects/deep-creek-solutions/retia-papeleria.webp",
+      width: 1600,
+      height: 1371,
+      alt: {
+        es: "Papelería con la identidad de Retia Health",
+        en: "Stationery with the Retia Health identity",
+      },
+    },
+    {
+      src: "/projects/deep-creek-solutions/login-notebook-verde.webp",
+      width: 1440,
+      height: 1080,
+      alt: {
+        es: "Pantalla de ingreso de la aplicación en una notebook sobre fondo verde",
+        en: "Application sign-in screen on a laptop over a green background",
+      },
+    },
+    {
+      src: "/projects/deep-creek-solutions/login-notebook-oscura.webp",
+      width: 1440,
+      height: 960,
+      alt: {
+        es: "Pantalla de ingreso de la aplicación en una notebook vista desde arriba",
+        en: "Application sign-in screen on a laptop seen from above",
+      },
+    },
   ],
   logo: { src: "/projects/logo-deep-creek.png", width: 392, height: 100 },
   relatedService: "serviceUxUi",
